@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+
 <html lang="en">
 
 <head>
@@ -6,54 +7,46 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <style>
-       footer {
-        text-align: center;
-        background-color: #063B00;
-        color: #E73F1E;
-       }
-
+        footer {
+            text-align: center;
+            background-color: #063B00;
+            color: #E73F1E;
+        }
     </style>
-
-    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/home_style.css">
 </head>
 
 <body>
-
     <header>
         <h1>My Profile</h1>
     </header>
 
-    <main>
-        <h2>Tshepho Madubanya</h2>
-        <img src="./images/prof.jpg" alt="profile picture" width="150" height="150">
-
-        <p class="fp-class">Fullname: Tshepho Madubanya</p>
-        <p class="fp-class">Age: 20</p>
-        <p class="fp-class">Qualification: Bachelor of IT</p>
-        <p class="fp-class">My qualification modules for 2026 are:</p>
-        <ul>
-            <li style="color: blue;">Introduction to Automation</li>
-            <li>Software Development</li>
-            <li>Networking</li>
-        </ul>
-        <p class="fp-class">
+    <aside class="lt-aside">
+        <p class="title">Profile Picture</p>
+        <img src="./images/prof.jpg" alt="profile picture" width="200" height="200">
+    </aside>
+    <main class="md-main">
+        <p class="title">About Myself</p>
+        <p class="">Fullname: Tshepho Madubanya</p>
+        <p class="">Age: 20</p>
+        <p class="">Qualification: Bachelor of IT</p>
+        <p class="">
             I am very passionate about <b>fullstack development</b>. I enjoy <i>
-                solving technical problems
-            </i> and I have multiple projects
-            lined up that I will upload on my portfolio. Stay tuned!
+                solving technical problems</i> and I have multiple projects lined up that I will upload on my portfolio. 
+                Stay tuned!
         </p>
-
-        <p class="fp-class">I also do sports, which include:</p>
-        <ol>
-            <li>Boxing</li>
-            <li>Athletics</li>
-            <li>Football</li>
-        </ol>
     </main>
 
+    <aside class="rt-aside">
+        <p class="title">Extra Mural</p>
+        <p> <b id="sub-title">Sports</b> <br />Boxing <br /> Athletics <br />Football</p>
+        <p>
+            <b id="sub-title">Societies</b> <br />Software Bests <br /> ID Bests Socials<br />
+            <b id="sub-title">Awards</b> <br />Best Boxer
+        </p>
+    </aside>
     <footer>
-        &copy; Copyright 2026 <i>TshephoTechGiants</i>
+        &copy; Copyright <i>TshephoTechGiants</i> 2026
     </footer>
 </body>
-
 </html>
