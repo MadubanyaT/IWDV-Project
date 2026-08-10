@@ -1,0 +1,45 @@
+.q-main {
+    margin:0;    width: 80%;
+    border-right: 4px solid #374151;
+    padding-bottom: 20px;
+    float: left;
+    
+}
+
+main div p{
+padding-left: 20px;
+
+}
+
+.q-main h3 {
+    margin:0;
+    padding-top: 20px;
+    border-bottom: 4px solid #374151;
+    text-align: center;
+} 
+
+#f-h3 {
+    border-top: 4px solid #374151;
+    padding: 0;
+}
+
+ol {
+    margin-bottom: 0;
+
+}
+
+.q-rt-aside {
+    width:19.88%;
+    float: right;
+}
+
+.q-ul {
+   margin-left: 30px;
+}
+
+.q-rt-aside h3 {
+    margin:0;
+    padding-top: 20px;
+    text-align: center;
+    border-bottom: 4px solid #374151;
+}

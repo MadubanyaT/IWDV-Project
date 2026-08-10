@@ -1,0 +1,28 @@
+* {
+    box-sizing: border-box;
+}
+
+.column {
+    float: left;
+    width: 50%;
+    height: 400px;
+}
+
+.col-1 {
+    margin-left: 20px;
+    list-style-type:armenian;
+}
+
+.col-2 {
+    margin-left: 20px;
+    list-style-type: georgian;
+}
+
+h2 {
+    border-bottom: 4px solid #374151;
+    text-align: center;
+}
+
+.c-bord {
+    border-left: 4px solid #374151;
+}

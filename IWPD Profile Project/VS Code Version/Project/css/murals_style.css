@@ -1,0 +1,18 @@
+.title {
+    border-bottom: 4px solid #374151;
+} 
+
+.sub-title {
+    font-weight: bold;
+    font-size: 22px;
+    
+}
+
+#m-main {
+    text-align: center;
+}
+
+ul.m-ul {
+    display: inline-block;
+    text-align: left;
+}
