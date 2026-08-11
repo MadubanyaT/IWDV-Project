@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacts</title>
+    <style>
+        footer {
+            text-align: center;
+            padding-bottom: 5px;
+            color: #C9D1D9;
+        }
+    </style>
+    <link rel="stylesheet" href="./css/home_style.css">
+    <link rel="stylesheet" href="./css/contacts_style.css">
+</head>
+<body>
+    <header>
+        <nav> 
+            <div class="navbar">
+                <div><a class="head" href="index.html">My Profile</a></span>
+                <ul class="li-menu">
+                    <li class="sec"><a href="index.html">Home</a></li>
+                    <li class="sec"><a href="qualifications.html">Qualifications</a> </li>
+                    <li class="sec"><a href="extra_murals.html">Extra Murals</a></li>
+                    <li class="sec"><a href="job_interest.html">Job Interests</a></li>
+                    <li class="sec active"><a href="contacts.html">Contacts</a></li>    
+                </ul>
+            </div>
+        </nav>
+    </header>
+</head>
+
+<body>
+    <form id="main-fields">
+        <label for="name">Name:</label> <br>
+        <input type="text" name="name" placeholder="Tshephang" required><br>
+
+        <label for="surname">Surname:</label> <br>
+        <input type="text" name="surname" placeholder="Malatjie" required><br>
+
+        <label for="phone">Cell Number:</label> <br>
+        <input type="tel" name="phone" pattern="^\d{10}$" placeholder="072-345-1192" required><br>
+
+        <label for="email">Email:</label> <br>
+        <input type="email" name="email" placeholder="TshephangM@gmail.com" required><br><br>
+
+        <label for="name">Budget Range:</label> <br>
+        <select id="budget">
+            <optgroup label="Prices">
+                <option value="1000-3000">R1000 - R3000</option>
+                <option value="3000-5000">R3000 - R5000</option>
+                <option value="5000-10000">R5000 - R10000</option>
+                <option value="10000-30000">R10000 - R30000</option>
+                <option value="30000-50000">R30000 - R50000</option>
+                <option value="50000-100000">R50000 - R100000</option>
+            </optgroup>
+        </select><br><br>
+
+        <label for="message">Message:</label><br>
+        <textarea rows="7" cols="30" maxlength="500"></textarea><br>
+
+        <button type="submit">submit</button><br><br>
+        <button id="btn-reset" type="reset">Reset Fields</button>
+    </form>
+
+    <footer>
+        &copy; Copyright <i>TshephoTechGiants</i> 2026
+    </footer>
+</body>
+</html>
